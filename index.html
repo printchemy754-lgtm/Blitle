@@ -18,7 +18,7 @@
       <div class="header-actions">
         <button class="button button-quiet" id="login-button">Log in</button>
         <button class="button button-dark" id="signup-button">Create account <span aria-hidden="true">↗</span></button>
-        <button class="avatar-button hidden" id="account-button" aria-label="Account menu">B</button>
+        <button class="avatar-button hidden" id="account-button" aria-label="Open your developer profile">B</button>
       </div>
     </header>
 
@@ -105,6 +105,27 @@
         <button class="button button-dark modal-submit" id="listing-submit" type="submit">List your app <span>↗</span></button>
         <p class="form-message" id="listing-message" role="status"></p>
       </form>
+    </dialog>
+
+    <dialog class="modal profile-modal" id="profile-modal">
+      <div class="modal-card profile-modal-card">
+        <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+        <div class="profile-heading">
+          <div class="profile-avatar-large" id="profile-avatar"></div>
+          <div><div class="eyebrow eyebrow-muted">BLITLE DEVELOPER</div><h2 id="profile-name">Developer</h2><p id="profile-bio" class="profile-bio">A member of the Blitle community.</p></div>
+        </div>
+        <section class="profile-edit-section hidden" id="profile-edit-section">
+          <form id="profile-form">
+            <label class="form-label">Developer name<input id="profile-name-input" required maxlength="50" name="display_name" placeholder="How should we call you?" /></label>
+            <label class="form-label">About you<textarea id="profile-bio-input" maxlength="240" name="bio" rows="3" placeholder="Tell people what you like making..."></textarea></label>
+            <label class="upload-zone profile-upload-zone" for="profile-photo"><span class="upload-icon">↑</span><strong id="profile-photo-title">Add a profile photo</strong><span>JPG, PNG, or WebP · up to 2 MB</span><input id="profile-photo" name="avatar" type="file" accept="image/jpeg,image/png,image/webp" /></label>
+            <button class="button button-dark modal-submit" id="profile-save-button" type="submit">Save profile <span>↗</span></button>
+            <p class="form-message" id="profile-message" role="status"></p>
+          </form>
+          <button class="profile-signout" id="profile-signout" type="button">Sign out</button>
+        </section>
+        <section class="profile-apps-section"><div class="profile-apps-heading"><h3 id="profile-apps-title">Apps</h3><span id="profile-app-count"></span></div><div class="profile-apps-list" id="profile-apps-list"></div></section>
+      </div>
     </dialog>
 
     <dialog class="modal" id="buy-modal"><div class="modal-card"><button class="modal-close" type="button" data-close aria-label="Close">×</button><div class="eyebrow eyebrow-muted">A LITTLE HEADS-UP</div><h2>Checkout is coming soon.</h2><p class="modal-description">This Blitle preview has demo checkout only. No payment will be taken. Real purchases need a payment provider connection.</p><button class="button button-dark modal-submit" type="button" data-close>Got it</button></div></dialog>
