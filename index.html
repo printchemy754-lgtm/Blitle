@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7f2" />
+    <meta name="description" content="Discover and share useful apps for your Casio graphing calculator." />
+    <title>Blitle — A little more from your calculator</title>
+  </head>
+  <body>
+    <div class="announcement"><span class="announcement-dot"></span> A better place for calculator apps <span class="announcement-arrow">↗</span></div>
+    <header class="site-header">
+      <a class="wordmark" href="#" aria-label="Blitle home"><span class="brand-mark">b</span> blitle<span class="brand-period">.</span></a>
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a class="nav-link active" href="#explore">Explore</a>
+        <a class="nav-link" href="#how-it-works">How it works</a>
+      </nav>
+      <div class="header-actions">
+        <button class="button button-quiet" id="login-button">Log in</button>
+        <button class="button button-dark" id="signup-button">Create account <span aria-hidden="true">↗</span></button>
+        <button class="avatar-button hidden" id="account-button" aria-label="Account menu">B</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-icon">✳</span> THE CALCULATOR APP MARKETPLACE</div>
+          <h1>A little more<br />from your <span class="hero-accent">calculator.</span></h1>
+          <p class="hero-description">Find clever little apps for your Casio. Made by curious people, for curious people.</p>
+          <div class="hero-actions">
+            <a class="button button-dark button-large" href="#explore">Explore apps <span aria-hidden="true">↘</span></a>
+            <button class="button button-light button-large" id="hero-create-button"><span class="plus">＋</span> Share your app</button>
+          </div>
+          <div class="hero-social-proof"><div class="mini-avatars"><span>J</span><span>M</span><span>A</span><span>+</span></div><span>Little tools. Big ideas.</span></div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a graphing calculator showing a colorful app">
+          <div class="art-spark spark-one">✳</div><div class="art-spark spark-two">✦</div><div class="art-spark spark-three">✳</div>
+          <div class="art-note note-top">MADE FOR<br />YOUR CASIO <span>↘</span></div>
+          <div class="calculator">
+            <div class="calc-top"><span class="calc-brand">CASIO</span><span class="calc-model">fx-CG50</span></div>
+            <div class="calc-screen"><div class="screen-top"><span>MAIN MENU</span><span>12:42</span></div><div class="app-grid"><span class="app-icon icon-chart">⌁</span><span class="app-icon icon-math">π</span><span class="app-icon icon-play">▶</span><span class="app-icon icon-note">♪</span><span class="app-icon icon-graph">⌗</span><span class="app-icon icon-star">✳</span></div><div class="screen-caption">Your next favorite app is in here.</div></div>
+            <div class="calc-buttons"><span class="calc-key key-menu">MENU</span><span class="calc-key">OPTN</span><span class="calc-key">VARS</span><span class="calc-key">EXE</span><span class="calc-key">SHIFT</span><span class="calc-key">ALPHA</span><span class="calc-key">x²</span><span class="calc-key">DEL</span><span class="calc-key">AC/ON</span><span class="calc-key key-circle">◉</span><span class="calc-key">−</span><span class="calc-key">+</span></div>
+          </div>
+          <div class="art-note note-bottom"><span>SMALL FILES.<br />BIG BRAIN ENERGY.</span> <b>↗</b></div>
+        </div>
+        <div class="hero-bottom-line"><span>BUILT FOR THE CURIOUS</span><span>GOOD APPS, NO CLUTTER</span><span>✳ &nbsp; COMMUNITY POWERED</span></div>
+      </section>
+
+      <section class="marketplace section-wrap" id="explore">
+        <div class="section-heading">
+          <div><div class="eyebrow eyebrow-muted">THE GOOD STUFF</div><h2>Find your next <span>favorite.</span></h2></div>
+          <a class="text-link" href="#app-grid">Browse all apps <span>↘</span></a>
+        </div>
+        <div class="browse-tools">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Search apps, tools, ideas..." aria-label="Search apps" /><kbd>⌘ K</kbd></label>
+          <div class="category-pills" role="group" aria-label="Filter by category">
+            <button class="category-pill selected" data-category="All">All apps <span id="app-count">08</span></button>
+            <button class="category-pill" data-category="Study">Study</button>
+            <button class="category-pill" data-category="Games">Games</button>
+            <button class="category-pill" data-category="Tools">Tools</button>
+          </div>
+          <button class="sort-button" id="sort-button">✦ &nbsp; Popular</button>
+        </div>
+        <div class="app-grid" id="app-grid" aria-live="polite"></div>
+        <div class="empty-state hidden" id="empty-state"><span>⌕</span><h3>No apps found just yet.</h3><p>Try a different search or category.</p></div>
+        <div class="view-more"><span>THAT'S THE CURRENT LINEUP</span><span class="view-more-icon">✳</span><span>HAVE SOMETHING TO ADD?</span><button class="text-link" id="bottom-create-button">Drop it here <span>↗</span></button></div>
+      </section>
+
+      <section class="creator-section" id="how-it-works">
+        <div class="creator-inner">
+          <div class="creator-copy"><div class="eyebrow"><span class="eyebrow-icon">✳</span> YOUR APP, OUT IN THE WORLD</div><h2>Made something<br />for your Casio?</h2><p>Give your little creation a place to live. Upload your app, set a price, and let the calculator community find it.</p><button class="button button-cream button-large" id="creator-button">List your app <span>↗</span></button></div>
+          <div class="steps">
+            <article class="step"><span class="step-number">01</span><div><h3>Make an account</h3><p>Your own little corner of Blitle. Takes a minute.</p></div><span class="step-icon">↗</span></article>
+            <article class="step"><span class="step-number">02</span><div><h3>Upload your .g3a</h3><p>Keep it under 2 MB. Nice and pocket-sized.</p></div><span class="step-icon">↑</span></article>
+            <article class="step"><span class="step-number">03</span><div><h3>Set a price &amp; share</h3><p>Free, paid, yours to decide. Let the world in.</p></div><span class="step-icon">✳</span></article>
+          </div>
+        </div>
+        <div class="creator-decoration decoration-left">BLITLE<br />COMMUNITY<br />MADE ✳</div>
+        <div class="creator-decoration decoration-right">GOOD<br />THINGS<br />SHARED</div>
+      </section>
+    </main>
+    <footer class="site-footer"><a class="wordmark footer-wordmark" href="#"><span class="brand-mark">b</span> blitle<span class="brand-period">.</span></a><span>Little apps. Big ideas. © 2025 Blitle</span><a href="#explore">Back to the good stuff ↑</a></footer>
+
+    <dialog class="modal" id="auth-modal">
+      <form class="modal-card" id="auth-form">
+        <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+        <div class="eyebrow eyebrow-muted">WELCOME TO BLITLE</div><h2 id="auth-title">Make yourself at home.</h2><p class="modal-description" id="auth-description">Create an account to share your app with the community.</p>
+        <label class="form-label">Email address<input required type="email" name="email" autocomplete="email" placeholder="you@example.com" /></label>
+        <label class="form-label">Password<input required type="password" name="password" minlength="6" autocomplete="new-password" placeholder="At least 6 characters" /></label>
+        <button class="button button-dark modal-submit" id="auth-submit" type="submit">Create account <span>↗</span></button>
+        <p class="form-footnote" id="auth-toggle-copy">Already have an account? <button type="button" class="inline-button" id="auth-toggle">Log in</button></p>
+        <p class="form-message" id="auth-message" role="status"></p>
+      </form>
+    </dialog>
+
+    <dialog class="modal" id="listing-modal">
+      <form class="modal-card" id="listing-form">
+        <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+        <div class="eyebrow eyebrow-muted">GIVE YOUR APP A HOME</div><h2>Put it out there.</h2><p class="modal-description">A tiny app deserves a big audience. Files must be .g3a and under 2 MB.</p>
+        <label class="form-label">App name<input required maxlength="70" name="title" placeholder="e.g. Graph Buddy" /></label>
+        <label class="form-label">A little about it<textarea required maxlength="500" name="description" rows="3" placeholder="What does it do? Who will love it?"></textarea></label>
+        <div class="form-row"><label class="form-label">Category<select name="category"><option>Tools</option><option>Study</option><option>Games</option></select></label><label class="form-label">Price (USD)<div class="price-input"><span>$</span><input required type="number" min="0" max="999.99" step="0.01" name="price" value="0" /></div></label></div>
+        <label class="upload-zone" for="g3a-file"><span class="upload-icon">↑</span><strong id="upload-title">Choose your .g3a file</strong><span id="upload-hint">Up to 2 MB · .g3a files only</span><input required id="g3a-file" name="file" type="file" accept=".g3a" /></label>
+        <button class="button button-dark modal-submit" id="listing-submit" type="submit">List your app <span>↗</span></button>
+        <p class="form-message" id="listing-message" role="status"></p>
+      </form>
+    </dialog>
+
+    <dialog class="modal" id="buy-modal"><div class="modal-card"><button class="modal-close" type="button" data-close aria-label="Close">×</button><div class="eyebrow eyebrow-muted">A LITTLE HEADS-UP</div><h2>Checkout is coming soon.</h2><p class="modal-description">This Blitle preview has demo checkout only. No payment will be taken. Real purchases need a payment provider connection.</p><button class="button button-dark modal-submit" type="button" data-close>Got it</button></div></dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
